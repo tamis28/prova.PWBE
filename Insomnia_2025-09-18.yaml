@@ -1,0 +1,465 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755784912925
+  modified: 1755784912925
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_16fc97f6a03b4be48c34e6582e33defb
+      created: 1755785830428
+      modified: 1755785843201
+      sortKey: -1755785830428
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_e2fd1650d82840efb488b33807a4b5e4
+          created: 1755785870215
+          modified: 1755785870215
+          sortKey: -1755785870215
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_9123dcd4c9d24afdb48d8eb6db6e9f16
+          created: 1756389299464
+          modified: 1756389299464
+          sortKey: -1756389299464
+          description: ""
+  - name: escola
+    meta:
+      id: fld_2a8bc6a144814b2e8a55cb026eb66454
+      created: 1756988412909
+      modified: 1756988412909
+      sortKey: -1756988412909
+      description: ""
+    children:
+      - name: professores
+        meta:
+          id: fld_ec6e8dcad43449d1960131cc2b6faf78
+          created: 1756991135049
+          modified: 1756991135049
+          sortKey: -1756991135049
+          description: ""
+      - name: turmas
+        meta:
+          id: fld_08be9b2f611947e097d63dfebdd26e46
+          created: 1756991162499
+          modified: 1756991162499
+          sortKey: -1756991162499
+          description: ""
+      - name: disciplinas
+        meta:
+          id: fld_8b499d1f314444fca9917bdd938d7d6a
+          created: 1756991773472
+          modified: 1756991773472
+          sortKey: -1756991773472
+          description: ""
+  - name: Prova
+    meta:
+      id: fld_257abb8722504fda8c1a68c0575b3b2c
+      created: 1758200716880
+      modified: 1758200716880
+      sortKey: -1758200716880
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_5f8aece355a14f63b40ccf78043e82d0
+          created: 1758201184754
+          modified: 1758201184754
+          sortKey: -1758201184754
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes/123.456.789-00
+            name: Buscar
+            meta:
+              id: req_582c6d814c5845fd8810c9d154600b56
+              created: 1758201020640
+              modified: 1758201864701
+              isPrivate: false
+              description: ""
+              sortKey: -1758201192865
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cliente
+            name: Atualizar
+            meta:
+              id: req_9e2817de51e64b7d8216d85371bd4b4c
+              created: 1758201041197
+              modified: 1758202352206
+              isPrivate: false
+              description: ""
+              sortKey: -1758201193015
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |2-
+                 {
+                        "id":"999",
+                        "nome completo":"Tamires Guarizzo",
+                        "email":"tamiresguarizzo@email.com",
+                        "CPF":"123.456.789-00",
+                        "telefone":"(18) 123456789",
+                        "endereço":"Rua 123"
+                 }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cliente
+            name: Cadastrar
+            meta:
+              id: req_4ab0bd3639004e1aba28a3c49f1dc1be
+              created: 1758201062252
+              modified: 1758202041114
+              isPrivate: false
+              description: ""
+              sortKey: -1758201192890
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "id":"777",
+                        "nome completo":"Leticia Guarizzo",
+                        "email":"leticia@email.com",
+                        "CPF":"111.222.333-44",
+                        "telefone":"(19) 00000000",
+                        "endereço":"Rua 890"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cliente/123.456.789-00
+            name: Alterar
+            meta:
+              id: req_c744a13d63dc4628b03aff190c28009d
+              created: 1758201083237
+              modified: 1758202211790
+              isPrivate: false
+              description: ""
+              sortKey: -1758201193115
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"endereço": "Rua 000"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes/111.222.333-44
+            name: Apagar
+            meta:
+              id: req_b0b8346241774198bf837d101ef17b12
+              created: 1758201100720
+              modified: 1758202079596
+              isPrivate: false
+              description: ""
+              sortKey: -1758201192915
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Listar
+            meta:
+              id: req_817b660e05744795987d2373cac87e5a
+              created: 1758201133589
+              modified: 1758201818884
+              isPrivate: false
+              description: ""
+              sortKey: -1758201192815
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Produtos
+        meta:
+          id: fld_790e15afc3c74ae0a74df34e508b8f00
+          created: 1758201396868
+          modified: 1758201396868
+          sortKey: -1758201396868
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos
+            name: Listar
+            meta:
+              id: req_9874fd581eb341b8a3d6cb6e11fb6d74
+              created: 1758201437816
+              modified: 1758202421997
+              isPrivate: false
+              description: ""
+              sortKey: -1758201437816
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto
+            name: Cadastrar
+            meta:
+              id: req_d6c36ea8d4014ea3b7ba9fe70de95f5c
+              created: 1758201452194
+              modified: 1758202561993
+              isPrivate: false
+              description: ""
+              sortKey: -1758201452194
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "id":"000",
+                        "nome":"Mochila",
+                        "descrição":"Escolar",
+                        "preço":"R$100,00",
+                        "quantidade em estoque":100
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/000
+            name: Apagar
+            meta:
+              id: req_692704b6531649819fe4c1663cb8b5f6
+              created: 1758201467465
+              modified: 1758202589370
+              isPrivate: false
+              description: ""
+              sortKey: -1758201467465
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto
+            name: Atualizar
+            meta:
+              id: req_7df5be4269d149c4bbf5ef24ee3b0cdb
+              created: 1758201489760
+              modified: 1758203113065
+              isPrivate: false
+              description: ""
+              sortKey: -1758201489760
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "id":"222",
+                        "nome":"Boné",
+                        "descrição":"Boné esportivo da nike preto",
+                        "preço":"R$69,99",
+                        "quantidade em estoque":31
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto/111
+            name: Alterar
+            meta:
+              id: req_668ee7452e57435fa68f15a9f8e3c824
+              created: 1758201505290
+              modified: 1758202677050
+              isPrivate: false
+              description: ""
+              sortKey: -1758201505290
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"preço":"R$90,00"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedidos
+        meta:
+          id: fld_2653b5a3f076471a8b801d11d9748f6c
+          created: 1758201414167
+          modified: 1758201414167
+          sortKey: -1758201414167
+          description: ""
+        children:
+          - url: http://localhost:3000/pedido
+            name: Cadastrar
+            meta:
+              id: req_3bc8d734c9b94a27a67484024a9ec54f
+              created: 1758201581821
+              modified: 1758203004602
+              isPrivate: false
+              description: ""
+              sortKey: -1758201581821
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "idcliente":"777",
+                        "idprodudo":"111",
+                        "quantidade":5,
+                        "data":"17/09/2025"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedido
+            name: Atualizar
+            meta:
+              id: req_084588ac4338425bb60130337ab9129b
+              created: 1758201612639
+              modified: 1758203063620
+              isPrivate: false
+              description: ""
+              sortKey: -1758201612639
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "idcliente":"999",
+                        "idprodudo":"111",
+                        "quantidade":10,
+                        "data":"18/10/2025"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785019753
+    modified: 1755785019753
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785019736
+    modified: 1755785019736
+    isPrivate: false
